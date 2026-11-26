@@ -73,7 +73,7 @@ Item {
 
             AppButton {
                 iconTxt: "󰚩" // Robot
-                cmd: "foot bash -c 'cd ~/tools/ai-chat/ && agy'"
+                cmd: "foot bash -c 'cd ~/tools/ai-chat/ && opencode'"
             }
 
             AppButton {

@@ -30,9 +30,9 @@
         "desc": "Voice and text chat"
     },
     {
-        "name": "Kew",
-        "exec": "foot -e kew",
-        "icon": "\u266b",
+        "name": "Sober",
+        "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=sober --file-forwarding org.vinegarhq.Sober -- @@u",
+        "icon": "org.vinegarhq.Sober",
         "desc": "Music player"
     },
     {
